@@ -1,0 +1,4 @@
+langchain-anthropic==0.3.22
+langchain-openai==0.3.35
+langgraph==0.6.11
+pydantic==2.13.5
