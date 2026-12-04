@@ -1,0 +1,24 @@
+{
+  "categories": [
+    "web_project",
+    "automation_project",
+    "maintenance_support",
+    "partnership",
+    "spam_or_irrelevant"
+  ],
+  "category_descriptions": {
+    "web_project": "Wants a new website, landing page or redesign.",
+    "automation_project": "Wants workflows, AI agents, integrations or reporting automated.",
+    "maintenance_support": "Has an existing system and needs fixes, updates or ongoing support.",
+    "partnership": "Agency, reseller or referral partnership proposal.",
+    "spam_or_irrelevant": "Sales pitches, link-building offers, job seekers or unrelated messages."
+  },
+  "scoring_rubric": {
+    "5": "Clear need that matches our services, a stated budget of $3,000 or more, and a timeline within 3 months.",
+    "4": "Clear need that matches our services, and either a budget of $1,000 or more or a near-term timeline.",
+    "3": "Relevant need, but budget or timeline is unclear.",
+    "2": "Weak fit: very small budget, vague request, or mostly outside our services.",
+    "1": "Spam, irrelevant, or no realistic project."
+  },
+  "fields_for_llm": ["lead_id", "source", "company", "role", "message", "budget", "timeline"]
+}
